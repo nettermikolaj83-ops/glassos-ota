@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.11.27.2",
+  "date": "2026-11-27",
+  "notes": "systemd-sysusers w paczce (naprawa openssh-server)"
+ },
+ {
   "version": "2026.11.27.1",
   "date": "2026-11-27",
   "notes": "apt install openssh-server: sshd z Debiana + systemd-sysusers"
