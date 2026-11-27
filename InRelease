@@ -7,17 +7,17 @@ Suite: stable
 Codename: glassos
 Architectures: amd64 all
 Description: GlassOS over-the-air updates
-Date: Wed, 18 Nov 2026 19:46:33 UTC
+Date: Fri, 27 Nov 2026 20:16:51 UTC
 MD5Sum:
- 401d43b5c6b48ed8824d4eb44518d73b 6097 Packages
- 49d2233fd8adda8909e8683de3d9068e 1857 Packages.gz
+ 6e22757ce50b3fb912b49de9d31aef2b 5989 Packages
+ b3b543319711f419865331d1fcde398b 1788 Packages.gz
 SHA256:
- 261d9eb48a99c8f8a1347d57834c5c747f3a6390616b1027a0a5492e05f02dc0 6097 Packages
- 5156fe01df15f7f5fcb6a96bf7d961f21f3d73945ae9a78f033e9ad96396813e 1857 Packages.gz
+ 4bee2500fd05f0e87c3142076aefb21b53baff24adbd63849317bd27ded1a892 5989 Packages
+ 2c14ced34820e81261512f58fba9f7afd048971ccf13fa09659aeef1040dcc72 1788 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSFTQ1ez4SbCwveKDuDuH6dGrdQ1gUCav4AmQAKCRCDuH6dGrdQ
-1jarAQCsCOLxUOrbIuALFGl8+tmHpkSniqGjrjmBxz7tfw0PEgD/Yus8BWNsEjVn
-dncEBrGwW3Gse/gmcZ7Mu8YqhfIAEgo=
-=dEgl
+iHUEARYKAB0WIQSFTQ1ez4SbCwveKDuDuH6dGrdQ1gUCawnlMwAKCRCDuH6dGrdQ
+1tOSAQDmJFJvM70+ZaO8n/yvaIfhXt1l+HLeIaTvavMgUo+egAD/fHcbTMC1CiA5
+6ybQ8MAX/1c9GS12qcWwZ0cAnxrzugc=
+=ObC7
 -----END PGP SIGNATURE-----
