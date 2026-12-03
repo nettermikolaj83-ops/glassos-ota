@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.03.11",
+  "date": "2026-12-03",
+  "notes": "Banki, rozmycie w duzych panelach, nizszy naglowek, animacje, pasek"
+ },
+ {
   "version": "2026.12.03.10",
   "date": "2026-12-03",
   "notes": "Checkboxy i radio w stylu macOS"
