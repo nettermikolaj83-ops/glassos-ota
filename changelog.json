@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.03.7",
+  "date": "2026-12-03",
+  "notes": "Mocniejsze zalamanie swiatla na krawedziach szkla"
+ },
+ {
   "version": "2026.12.03.6",
   "date": "2026-12-03",
   "notes": "Styl macOS: okna z zaokraglonymi rogami i przyciskami po lewej, panele (Centrum, powiadomienia, Spotlight) jako przezroczyste szklo"
