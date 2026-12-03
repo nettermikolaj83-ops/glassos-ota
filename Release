@@ -4,10 +4,10 @@ Suite: stable
 Codename: glassos
 Architectures: amd64 all
 Description: GlassOS over-the-air updates
-Date: Thu, 03 Dec 2026 20:33:46 UTC
+Date: Thu, 03 Dec 2026 20:35:45 UTC
 MD5Sum:
- 52bb7cb974b471ce00b164849ea26006 5761 Packages
- 420b94928641428aa4b1f8c0947e9a71 1608 Packages.gz
+ f2bed49e2ba3ef4bc6c390536bf6e346 5765 Packages
+ 15c1c50fb5d7a8904fff8a83ed92a8a9 1569 Packages.gz
 SHA256:
- 7faaedca5011f26be4d556afd906f548dee03a82d43e550aeaa276ad5bfd55f5 5761 Packages
- 230fc55b3e85a8c19a79801bf5bbff81642ff20ab03902e83df72b44d1549d8e 1608 Packages.gz
+ 942023fa08d04f823f269d901fc80396fbae6a2450e14c92dae45dab70f534db 5765 Packages
+ 2420346775aefa464e5d193e392bde72116b76694a733f009ac26a44a2d0d0e0 1569 Packages.gz
