@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.03.1",
+  "date": "2026-12-03",
+  "notes": "Szklo: czyste (bez rozmycia), jasna krawedz - widzety, dock; rozmycie domyslnie 0"
+ },
+ {
   "version": "2026.11.27.3",
   "date": "2026-11-27",
   "notes": "systemd-sysusers: szuka plikow po nazwie (openssh-server)"
