@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.03.14",
+  "date": "2026-12-03",
+  "notes": "Refrakcja: rozmycie tla nie rozmywa juz rozszczepienia"
+ },
+ {
   "version": "2026.12.03.13",
   "date": "2026-12-03",
   "notes": "Gladka tecza dyspersji, chroma 0.25, glass_blur 0 dla refrakcji"
