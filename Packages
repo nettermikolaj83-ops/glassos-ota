@@ -1,21 +1,21 @@
 Package: glassos-desktop
-Version: 2026.12.03.7
+Version: 2026.12.03.10
 Architecture: all
 Maintainer: GlassOS <ota@glassos.invalid>
 Installed-Size: 200120
 Depends: python3, python3-gi, python3-gi-cairo, python3-xlib, python3-psutil, xfdesktop4, xdg-user-dirs, papirus-icon-theme, cups, cups-bsd, cups-browsed, ipp-usb, sane-utils, sane-airscan, simple-scan, system-config-printer, appmenu-gtk3-module, ffmpeg, slop, xinput, scrot, xclip, libnotify-bin, xss-lock, upower, python3-evdev, redshift, pulseaudio-utils, ntfs-3g, efibootmgr, glassos-logind-compat, kdeconnect, fonts-noto-color-emoji, fonts-inter, wayfire, seatd, cage, xwayland, grim, slurp, wl-clipboard, wf-recorder, wlr-randr, wlsunset, wtype, swayidle, libgtk-layer-shell0, gir1.2-gtklayershell-0.1, libgtk-session-lock0, xdg-desktop-portal-wlr, xfce4-terminal, swappy, poppler-utils, rsync, tesseract-ocr, tesseract-ocr-pol, tesseract-ocr-eng, zbar-tools, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-libav, gstreamer1.0-gtk3, python3-mutagen, ffmpegthumbnailer, python3-cryptography, breeze-cursor-theme, dmz-cursor-theme, xcursor-themes, lxc, dnsmasq-base, python3-pyatspi
 Conflicts: jstest-gtk, alacritty
 Replaces: jstest-gtk
-Filename: pool/glassos-desktop_2026.12.03.7_all.deb
-Size: 69402884
-MD5sum: 81ece76bdb88f153c5ce6dba73530ee2
-SHA1: 013f43cb050384a63e3fcafb337080fd4ee19c95
-SHA256: 0fecc4b8759a9481410b82638957b041829dd07295da16d7bd8bfa0f228b745a
+Filename: pool/glassos-desktop_2026.12.03.10_all.deb
+Size: 69399184
+MD5sum: a090f9749357bab77f940077243bfb4d
+SHA1: f553eff10e3cad4a7b7262f5dbc31072e84f6cc7
+SHA256: de423b3ffcc56c20779e158da41a543554ecd2c43dde7e0d97c2a9e779dd807b
 Section: x11
 Priority: optional
 Description: GlassOS desktop (top bar, dock tools, Settings, apps, themes)
  All GlassOS's own programs and settings, updated over the air.
- Mocniejsze zalamanie swiatla na krawedziach szkla
+ Checkboxy i radio w stylu macOS
 
 Package: glassos-desktop
 Version: 2026.12.03.8
