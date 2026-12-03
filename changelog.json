@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.03.13",
+  "date": "2026-12-03",
+  "notes": "Gladka tecza dyspersji, chroma 0.25, glass_blur 0 dla refrakcji"
+ },
+ {
   "version": "2026.12.03.12",
   "date": "2026-12-03",
   "notes": "Mocniejsze rozszczepienie RGB na krawedziach szkla"
