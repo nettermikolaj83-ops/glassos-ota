@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.03.6",
+  "date": "2026-12-03",
+  "notes": "Styl macOS: okna z zaokraglonymi rogami i przyciskami po lewej, panele (Centrum, powiadomienia, Spotlight) jako przezroczyste szklo"
+ },
+ {
   "version": "2026.12.03.5",
   "date": "2026-12-03",
   "notes": "Szklo przezroczyste (bez rozjasnienia): czyste zalamanie przy brzegu"
