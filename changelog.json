@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.03.3",
+  "date": "2026-12-03",
+  "notes": "Szklo: bez obramowan, ciagle zalamanie bez powtorzen"
+ },
+ {
   "version": "2026.12.03.2",
   "date": "2026-12-03",
   "notes": "Czyste szklo z zalamaniem swiatla (wtyczka glassrefract): widzety, dock, panele; przelacznik w Ustawieniach"
