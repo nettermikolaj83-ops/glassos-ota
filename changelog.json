@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.03.16",
+  "date": "2026-12-03",
+  "notes": "Refrakcja: rozmycie tla nie rozmywa juz rozszczepienia"
+ },
+ {
   "version": "2026.12.03.15",
   "date": "2026-12-03",
   "notes": "Refrakcja: rozmycie tla nie rozmywa juz rozszczepienia"
