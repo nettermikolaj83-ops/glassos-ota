@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.03.2",
+  "date": "2026-12-03",
+  "notes": "Czyste szklo z zalamaniem swiatla (wtyczka glassrefract): widzety, dock, panele; przelacznik w Ustawieniach"
+ },
+ {
   "version": "2026.12.03.1",
   "date": "2026-12-03",
   "notes": "Szklo: czyste (bez rozmycia), jasna krawedz - widzety, dock; rozmycie domyslnie 0"
