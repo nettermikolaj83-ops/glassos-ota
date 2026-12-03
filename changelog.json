@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.03.4",
+  "date": "2026-12-03",
+  "notes": "Gladsze zalamanie, jasniejsze szklo, kontrolki w stylu macOS (przelaczniki, przyciski, suwaki)"
+ },
+ {
   "version": "2026.12.03.3",
   "date": "2026-12-03",
   "notes": "Szklo: bez obramowan, ciagle zalamanie bez powtorzen"
