@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.04.1",
+  "date": "2026-12-04",
+  "notes": "Usunieto aplikacje GlassOS VR"
+ },
+ {
   "version": "2026.12.03.17",
   "date": "2026-12-03",
   "notes": "Rozszczepienie kolorow takze na krawedzi duzych paneli"
