@@ -1,21 +1,21 @@
 {
- "version": "2026.11.13.1555",
- "release": "rootfs-2026.11.13.1555",
- "base": "https://github.com/nettermikolaj83-ops/glassos-ota/releases/download/rootfs-2026.11.13.1555",
- "root_uuid": "3b7ffca6-f555-4fc8-a0d6-d6b27aaf8a5b",
- "glassos_desktop": "2026.11.13.1",
- "unpacked_size": 8568079213,
- "created": "2026-11-13 15:57",
+ "version": "2026.12.05.1110",
+ "release": "rootfs-2026.12.05.1110",
+ "base": "https://github.com/nettermikolaj83-ops/glassos-ota/releases/download/rootfs-2026.12.05.1110",
+ "root_uuid": "582c7298-a567-43f1-9235-c7435d27c942",
+ "glassos_desktop": "2026.11.13.7",
+ "unpacked_size": 9353674359,
+ "created": "2026-12-05 11:13",
  "parts": [
   {
    "name": "glassos-rootfs.tar.zst.part00",
    "size": 1992294400,
-   "sha256": "1a6fbd15752dee86edbd1bde588d81fd4ce1f1ee04343b235087104a0f7c61ec"
+   "sha256": "2f1033f52986c86c100ae33f6a5615e023dfdb345a74dcfdc0dd49c76384c4ea"
   },
   {
    "name": "glassos-rootfs.tar.zst.part01",
-   "size": 774197334,
-   "sha256": "3651b63c7a8dd72649b5f5f3f2ef62a4ca97d1f7cc030647c9bc7aff04c5f650"
+   "size": 977423435,
+   "sha256": "bbe22293eabd6f9d2dde71268805fa41cd321b8c04581f7a5d4f06912cf842fd"
   }
  ]
 }
