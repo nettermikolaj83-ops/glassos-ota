@@ -1,23 +1,4 @@
 Package: glassos-desktop
-Version: 2026.12.03.17
-Architecture: all
-Maintainer: GlassOS <ota@glassos.invalid>
-Installed-Size: 200892
-Depends: python3, python3-gi, python3-gi-cairo, python3-xlib, python3-psutil, xfdesktop4, xdg-user-dirs, papirus-icon-theme, cups, cups-bsd, cups-browsed, ipp-usb, sane-utils, sane-airscan, simple-scan, system-config-printer, appmenu-gtk3-module, ffmpeg, slop, xinput, scrot, xclip, libnotify-bin, xss-lock, upower, python3-evdev, redshift, pulseaudio-utils, ntfs-3g, efibootmgr, glassos-logind-compat, kdeconnect, fonts-noto-color-emoji, fonts-inter, wayfire, seatd, cage, xwayland, grim, slurp, wl-clipboard, wf-recorder, wlr-randr, wlsunset, wtype, swayidle, libgtk-layer-shell0, gir1.2-gtklayershell-0.1, libgtk-session-lock0, xdg-desktop-portal-wlr, xfce4-terminal, swappy, poppler-utils, rsync, tesseract-ocr, tesseract-ocr-pol, tesseract-ocr-eng, zbar-tools, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-libav, gstreamer1.0-gtk3, python3-mutagen, ffmpegthumbnailer, python3-cryptography, breeze-cursor-theme, dmz-cursor-theme, xcursor-themes, lxc, dnsmasq-base, python3-pyatspi
-Conflicts: jstest-gtk, alacritty
-Replaces: jstest-gtk
-Filename: pool/glassos-desktop_2026.12.03.17_all.deb
-Size: 70184568
-MD5sum: 87f3ebe5e6c6c4fb47147ef5b1893f1a
-SHA1: a996bc9c9ce9c12698290fad6f6b2424b16188c3
-SHA256: 4062b2fd62c88ebd902c3edb45a7a3a67e7b26ecc2a1d58a17379939cd8af964
-Section: x11
-Priority: optional
-Description: GlassOS desktop (top bar, dock tools, Settings, apps, themes)
- All GlassOS's own programs and settings, updated over the air.
- Rozszczepienie kolorow takze na krawedzi duzych paneli
-
-Package: glassos-desktop
 Version: 2026.12.04.1
 Architecture: all
 Maintainer: GlassOS <ota@glassos.invalid>
@@ -54,6 +35,25 @@ Priority: optional
 Description: GlassOS desktop (top bar, dock tools, Settings, apps, themes)
  All GlassOS's own programs and settings, updated over the air.
  Przyciski okien jak w Windows (po prawej)
+
+Package: glassos-desktop
+Version: 2026.12.05.2
+Architecture: all
+Maintainer: GlassOS <ota@glassos.invalid>
+Installed-Size: 199408
+Depends: python3, python3-gi, python3-gi-cairo, python3-xlib, python3-psutil, xfdesktop4, xdg-user-dirs, papirus-icon-theme, cups, cups-bsd, cups-browsed, ipp-usb, sane-utils, sane-airscan, simple-scan, system-config-printer, appmenu-gtk3-module, ffmpeg, slop, xinput, scrot, xclip, libnotify-bin, xss-lock, upower, python3-evdev, redshift, pulseaudio-utils, ntfs-3g, efibootmgr, glassos-logind-compat, kdeconnect, fonts-noto-color-emoji, fonts-inter, wayfire, seatd, cage, xwayland, grim, slurp, wl-clipboard, wf-recorder, wlr-randr, wlsunset, wtype, swayidle, libgtk-layer-shell0, gir1.2-gtklayershell-0.1, libgtk-session-lock0, xdg-desktop-portal-wlr, xfce4-terminal, swappy, poppler-utils, rsync, tesseract-ocr, tesseract-ocr-pol, tesseract-ocr-eng, zbar-tools, gir1.2-gstreamer-1.0, gir1.2-gst-plugins-base-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-libav, gstreamer1.0-gtk3, python3-mutagen, ffmpegthumbnailer, python3-cryptography, breeze-cursor-theme, dmz-cursor-theme, xcursor-themes, lxc, dnsmasq-base, python3-pyatspi
+Conflicts: jstest-gtk, alacritty
+Replaces: jstest-gtk
+Filename: pool/glassos-desktop_2026.12.05.2_all.deb
+Size: 68721184
+MD5sum: 7077f295f461c6cd247a442155645d80
+SHA1: 7250ef8b6e3d1e5dfc8f1d3df0860b3f549c4987
+SHA256: 8952e5e5c71cdc50e2c984e8cb30acc645c3015b6c9da8467d0d4e6d56a24427
+Section: x11
+Priority: optional
+Description: GlassOS desktop (top bar, dock tools, Settings, apps, themes)
+ All GlassOS's own programs and settings, updated over the air.
+ Naprawa przywracania fabrycznego (remount w initramfs)
 
 Package: glassos-logind-compat
 Version: 1.0
