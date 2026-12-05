@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.05.1",
+  "date": "2026-12-05",
+  "notes": "Przyciski okien jak w Windows (po prawej)"
+ },
+ {
   "version": "2026.12.04.1",
   "date": "2026-12-04",
   "notes": "Usunieto aplikacje GlassOS VR"
@@ -293,10 +298,5 @@
   "version": "2026.11.12.4",
   "date": "2026-11-12",
   "notes": "Gry i okna pełnoekranowe bez przezroczystości – tło pulpitu nie prześwituje"
- },
- {
-  "version": "2026.11.12.3",
-  "date": "2026-11-12",
-  "notes": "Pierwsza wersja GlassOS OTA: drukarki, menu na górze, animacje, Monitor aktywności, gesty, nagrywanie ekranu, bateria, aktualizacje."
  }
 ]
