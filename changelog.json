@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.14.2",
+  "date": "2026-12-14",
+  "notes": "Reset fabryczny: po 'Usun wszystko' start z kreatorem pierwszego uruchomienia (zamiast miko/1234); po 'Zachowaj' bez kreatora"
+ },
+ {
   "version": "2026.12.14.1",
   "date": "2026-12-14",
   "notes": "Pierwsze uruchomienie jak w Windows: pelnoekranowy kreator (jezyk, Wi-Fi, konto, wyglad), aktualizacja z paskiem pobieranie/instalowanie; wygaszacz ostry; szklane widgety na ekranie blokady"
@@ -293,10 +298,5 @@
   "version": "2026.11.12.7",
   "date": "2026-11-12",
   "notes": "Launchpad znowu szklany i rozmyty (gry nadal bez przezroczystości)"
- },
- {
-  "version": "2026.11.12.6",
-  "date": "2026-11-12",
-  "notes": "Test OTA: poprawione powiększanie partycji przy pierwszym starcie (naprawa błędu grub>)"
  }
 ]
