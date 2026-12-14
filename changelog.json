@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.14.4",
+  "date": "2026-12-14",
+  "notes": "Kreator: animacja przejsc przywrocona, Enter = dalej, Backspace/Esc = wstecz"
+ },
+ {
   "version": "2026.12.14.3",
   "date": "2026-12-14",
   "notes": "Kreator pierwszego uruchomienia: przejscie miedzy krokami bez animacji, Enter = dalej, zabezpieczenie przed zawieszeniem na kroku"
@@ -293,10 +298,5 @@
   "version": "2026.11.12.9",
   "date": "2026-11-12",
   "notes": "Pady Xbox przez Bluetooth: moduł uhid, lepsze parowanie (agent, zaufanie, połączenie), ustawienia BlueZ"
- },
- {
-  "version": "2026.11.12.8",
-  "date": "2026-11-12",
-  "notes": "Po aktualizacji GlassOS automatyczne wylogowanie po 5 s; równe ikony w Ustawieniach"
  }
 ]
