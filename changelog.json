@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.14.3",
+  "date": "2026-12-14",
+  "notes": "Kreator pierwszego uruchomienia: przejscie miedzy krokami bez animacji, Enter = dalej, zabezpieczenie przed zawieszeniem na kroku"
+ },
+ {
   "version": "2026.12.14.2",
   "date": "2026-12-14",
   "notes": "Reset fabryczny: po 'Usun wszystko' start z kreatorem pierwszego uruchomienia (zamiast miko/1234); po 'Zachowaj' bez kreatora"
@@ -293,10 +298,5 @@
   "version": "2026.11.12.8",
   "date": "2026-11-12",
   "notes": "Po aktualizacji GlassOS automatyczne wylogowanie po 5 s; równe ikony w Ustawieniach"
- },
- {
-  "version": "2026.11.12.7",
-  "date": "2026-11-12",
-  "notes": "Launchpad znowu szklany i rozmyty (gry nadal bez przezroczystości)"
  }
 ]
