@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.14.5",
+  "date": "2026-12-14",
+  "notes": "Kreator: Enter=dalej, Backspace/Esc=wstecz, zabezpieczenie przejsc (naprawa: poprzednie wersje nie zawieraly zmian kreatora)"
+ },
+ {
   "version": "2026.12.14.4",
   "date": "2026-12-14",
   "notes": "Kreator: animacja przejsc przywrocona, Enter = dalej, Backspace/Esc = wstecz"
@@ -293,10 +298,5 @@
   "version": "2026.11.12.10",
   "date": "2026-11-12",
   "notes": "Bluetooth: włączenie się utrzymuje (odblokowanie rfkill bez narzędzia rfkill, AutoEnable, stan przez D-Bus)"
- },
- {
-  "version": "2026.11.12.9",
-  "date": "2026-11-12",
-  "notes": "Pady Xbox przez Bluetooth: moduł uhid, lepsze parowanie (agent, zaufanie, połączenie), ustawienia BlueZ"
  }
 ]
