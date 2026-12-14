@@ -1,5 +1,10 @@
 [
  {
+  "version": "2026.12.14.1",
+  "date": "2026-12-14",
+  "notes": "Pierwsze uruchomienie jak w Windows: pelnoekranowy kreator (jezyk, Wi-Fi, konto, wyglad), aktualizacja z paskiem pobieranie/instalowanie; wygaszacz ostry; szklane widgety na ekranie blokady"
+ },
+ {
   "version": "2026.12.05.2",
   "date": "2026-12-05",
   "notes": "Naprawa przywracania fabrycznego (remount w initramfs)"
@@ -293,10 +298,5 @@
   "version": "2026.11.12.6",
   "date": "2026-11-12",
   "notes": "Test OTA: poprawione powiększanie partycji przy pierwszym starcie (naprawa błędu grub>)"
- },
- {
-  "version": "2026.11.12.5",
-  "date": "2026-11-12",
-  "notes": "Aktualizacje przychodzą szybciej: sprawdzanie 2 min po starcie, potem co 3 godziny"
  }
 ]
